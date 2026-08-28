@@ -2,14 +2,8 @@ Olá, 👋
 
 Meu nome é Lafaiete, sou Analista Testes e QA.
 
-- 🔭 Atualmente atuo em um projeto onde o foco é Testes de API utilizando o Postman
-- 🌱 Estou estudando automação de testes em Cypress
-
-<div align="center">
-  <a href="https://github.com/lafaietemachado">
-  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=lafaietemachado&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=lafaietemachado&layout=compact&langs_count=7&theme=dracula"/>
-</div>
+- 🔭 Atualmente atuo em um projeto onde o foco é testes Front End, porém tambem efetuamos testes de API utilizando o Postman
+- 🌱 Automação de testes em Cypress
 
 ## Tecnologias que conheço 
   
