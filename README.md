@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/lafaietemachado"><img src="https://img.shields.io/badge/LinkedIn-lafaietemachado-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://lafaietemachado.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-lafaietemachado.github.io-14202B?style=for-the-badge" alt="Portfólio"></a>
   <img src="https://img.shields.io/badge/São%20Paulo-Remoto-2EA44F?style=for-the-badge" alt="São Paulo · Remoto">
 </p>
 
@@ -31,8 +32,10 @@ Meu dia a dia vai da análise das histórias de usuário até a automação:
 | [**Projeto Playwright**](https://github.com/lafaietemachado/Projeto_Playwright) | Testes Web (e-commerce) e de API REST, Page Objects, fixtures e CI no GitHub Actions | Playwright · TypeScript · GitHub Actions |
 | [**Projeto API ServeRest**](https://github.com/lafaietemachado/Projeto_API_ServeRest) · [📊 relatório](https://lafaietemachado.github.io/Projeto_API_ServeRest/) | 28 testes de API: regras de negócio, autorização, **testes de contrato** e fluxo de compra de ponta a ponta | Playwright · TypeScript · Zod · GitHub Pages |
 | [**Projeto Cypress BDD**](https://github.com/lafaietemachado/Projeto_Cypress_BDD) · [📊 relatório](https://lafaietemachado.github.io/Projeto_Cypress_BDD/) | 25 cenários BDD em português (Cucumber), Esquema do Cenário, Page Objects e **um bug real encontrado e documentado** | Cypress · Cucumber · TypeScript · GitHub Pages |
+| [**Projeto Performance k6**](https://github.com/lafaietemachado/Projeto_Performance_k6) · [📊 relatório](https://lafaietemachado.github.io/Projeto_Performance_k6/) | Smoke, carga, estresse e pico numa jornada de compra, com metas de desempenho por rota | k6 · JavaScript · GitHub Pages |
+| [**Projeto Documentação de QA**](https://github.com/lafaietemachado/Projeto_Documentacao_QA) | Análise de histórias, plano de testes com risco, pairwise, cenários BDD, teste exploratório e **4 bugs reais com evidência** | Markdown · Plano de testes · BDD |
 
-> 🔧 Novos projetos chegando: documentação de QA (plano, cenários e bugs) e testes de carga com k6.
+> 🌐 **Portfólio completo:** https://lafaietemachado.github.io
 
 ---
 
