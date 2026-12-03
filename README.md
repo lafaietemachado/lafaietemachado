@@ -30,8 +30,9 @@ Meu dia a dia vai da análise das histórias de usuário até a automação:
 |---|---|---|
 | [**Projeto Playwright**](https://github.com/lafaietemachado/Projeto_Playwright) | Testes Web (e-commerce) e de API REST, Page Objects, fixtures e CI no GitHub Actions | Playwright · TypeScript · GitHub Actions |
 | [**Projeto API ServeRest**](https://github.com/lafaietemachado/Projeto_API_ServeRest) · [📊 relatório](https://lafaietemachado.github.io/Projeto_API_ServeRest/) | 28 testes de API: regras de negócio, autorização, **testes de contrato** e fluxo de compra de ponta a ponta | Playwright · TypeScript · Zod · GitHub Pages |
+| [**Projeto Cypress BDD**](https://github.com/lafaietemachado/Projeto_Cypress_BDD) · [📊 relatório](https://lafaietemachado.github.io/Projeto_Cypress_BDD/) | 25 cenários BDD em português (Cucumber), Esquema do Cenário, Page Objects e **um bug real encontrado e documentado** | Cypress · Cucumber · TypeScript · GitHub Pages |
 
-> 🔧 Novos projetos chegando: Cypress com BDD, documentação de QA (plano, cenários e bugs) e testes de carga com k6.
+> 🔧 Novos projetos chegando: documentação de QA (plano, cenários e bugs) e testes de carga com k6.
 
 ---
 
