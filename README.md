@@ -1,59 +1,84 @@
-Olá, 👋
+<h1 align="center">Lafaiete Machado · QA Engineer</h1>
 
-Meu nome é Lafaiete, sou Analista Testes e QA.
+<p align="center">
+  Qualidade de software de ponta a ponta: da análise da história ao teste automatizado rodando na pipeline.
+</p>
 
-- 🔭 Atualmente atuo em um projeto onde o foco é testes Front End, porém tambem efetuamos testes de API utilizando o Postman
-- 🌱 Automação de testes em Cypress
+<p align="center">
+  <a href="https://www.linkedin.com/in/lafaietemachado"><img src="https://img.shields.io/badge/LinkedIn-lafaietemachado-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <img src="https://img.shields.io/badge/São%20Paulo-Remoto-2EA44F?style=for-the-badge" alt="São Paulo · Remoto">
+</p>
 
-## Tecnologias que conheço 
-  
-<div style="display: inline_block"><br>
-  <img align="center" alt="Js" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <img align="center" alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white">
-  <img align="center" alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white">
-  <img align="center" alt="Swagger" src="https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white">
-  <img align="center" alt="Cypress" src="https://img.shields.io/badge/-cypress-%23E5E5E5?style=for-the-badge&logo=cypress&logoColor=058a5e">
-  <img align="center" alt="Selenium" src="https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white">
-  <img align="center" alt="Cucumber" src="https://img.shields.io/badge/Cucumber-open.svg?style=for-the-badge&logo=Cucumber&logoColor=white">
-  <img align="center" alt="Jmeter" src="https://img.shields.io/badge/-Jmeter-%43B02A?style=for-the-badge&logo=Jmeter&logoColor=white">
-  <img align="center" alt="JUnit" src="https://img.shields.io/badge/-Junit-%43B02A?style=for-the-badge&logo=Junit&logoColor=white">
-  
-  * RestAssured 
-  * Gherkin
-  * BDD
-  * Azure Devops
-  * Scrum
-  * Kanban
-  * Comandos SQL
-  * Jmeter
-  * Cypress
+---
 
-## Certificações
-  * SFPC
-  * KEPC
-  
-## Banco de dados que utilizo
-  
-  <img align="center" alt="MySQL" src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white">
-  <img align="center" alt="SQLServer" src="https://img.shields.io/badge/Microsoft%20SQL%20Sever-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white">
-  
-## Ferramentas que utilizo  
-  
-  <img align="center" alt="Eclipse" src="https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipse&logoColor=white">
-  <img align="center" alt="VSCode" src="https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white">
-  <img align="center" alt="GIT" src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white">
-  <img align="center" alt="GitHub" src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white">
-  <img align="center" alt="Azure Devops" src="https://img.shields.io/badge/-Azure%20Devops-blue?style=for-the-badge&logo=Azure%20Devops&logoColor=white">
-  <img align="center" alt="Jira" src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=Jira&logoColor=white">
-  <img align="center" alt="Confluence" src="https://img.shields.io/badge/confluence-%23172BF4.svg?style=for-the-badge&logo=confluence&logoColor=white">
-  <img align="center" alt="Trello" src="https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white">
-</div>
+## 👋 Sobre mim
 
-## Contatos e redes sociais: 
-<div> 
-  <a href="https://www.linkedin.com/in/lafaietemachado/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  <a href = "mailto:lafaiete.machado@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://t.me/lafaiete_machado" target="_blank"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" target="_blank"></a>
-  <a href="https://contate.me/lafaietemachado" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" target="_blank"></a>
-</div>
- 
+Sou **QA Engineer** e trabalho com teste de software há mais de 5 anos, sempre em times ágeis (Scrum e Kanban).
+Meu dia a dia vai da análise das histórias de usuário até a automação:
+
+- 🧠 **Análise e estratégia de testes**: cenários em BDD (Dado / Quando / Então), técnicas como particionamento, valor-limite e pairwise, e planos de teste no **Azure Test Plans**
+- 🤖 **Automação Web**: **Playwright** e **Cypress** com JavaScript/TypeScript e Page Objects
+- 🔌 **Testes de API**: Postman, Rest Assured, Swagger/OpenAPI e testes de contrato
+- 🚀 **CI/CD**: testes rodando em pipeline no **Azure DevOps**, **GitHub Actions** e GitLab CI, com relatórios (Mochawesome, HTML Reporter)
+- 🐞 **Bugs bem reportados**: passos claros, evidências e impacto, para o time corrigir rápido
+
+---
+
+## 🏆 Projetos em destaque
+
+| Projeto | O que mostra | Stack |
+|---|---|---|
+| [**Projeto Playwright**](https://github.com/lafaietemachado/Projeto_Playwright) | Testes Web (e-commerce) e de API REST, Page Objects, fixtures e CI no GitHub Actions | Playwright · TypeScript · GitHub Actions |
+
+> 🔧 Novos projetos chegando: testes de API com ServeRest, Cypress com BDD, documentação de QA (plano, cenários e bugs) e testes de carga com k6.
+
+---
+
+## 🧰 Stack
+
+**Automação**<br>
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![Cypress](https://img.shields.io/badge/Cypress-17202C?style=flat-square&logo=cypress&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
+![Cucumber](https://img.shields.io/badge/Cucumber-23D96C?style=flat-square&logo=cucumber&logoColor=white)
+
+**Linguagens**<br>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+
+**API e performance**<br>
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
+![Rest Assured](https://img.shields.io/badge/Rest%20Assured-5A9E4B?style=flat-square)
+![JMeter](https://img.shields.io/badge/JMeter-D22128?style=flat-square&logo=apachejmeter&logoColor=white)
+![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white)
+
+**Gestão, CI e observabilidade**<br>
+![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/GitLab%20CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![Kibana](https://img.shields.io/badge/Kibana-005571?style=flat-square&logo=kibana&logoColor=white)
+
+**Bancos de dados**<br>
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+---
+
+## 📜 Certificações
+
+- **SFPC**: Scrum Foundation Professional Certificate
+- **KEPC**: Kanban Essentials Professional Certificate
+- **Playwright**: curso com certificado
+
+---
+
+## 📫 Vamos conversar?
+
+Estou aberto a oportunidades de **QA / Automação de Testes**, de preferência **remotas**.
+Me chame no [LinkedIn](https://www.linkedin.com/in/lafaietemachado).
